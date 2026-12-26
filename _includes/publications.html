@@ -1,21 +1,54 @@
+
 <section class="section publications" id="publications" aria-labelledby="publications-title">
   <div class="wrap">
+
     <div class="section-head">
-      <div><span class="eyebrow">Our work</span><h2 id="publications-title">Publications</h2></div>
-      {% if site.data.publications.size == 0 %}
-      <div class="pub-note"><p>Our publication list will be added here soon.</p></div>
-      {% endif %}
+      <div>
+        <span class="eyebrow">Our work</span>
+        <h2 id="publications-title">Select Publications</h2>
+      </div>
     </div>
-    {% if site.data.publications.size > 0 %}
+
+    <p>
+      For all publications, visit
+      <a href="https://scholar.google.com/citations?user=fnPNcHAAAAAJ&amp;hl=en"
+         target="_blank" rel="noopener noreferrer">Google Scholar</a>.
+    </p>
+
+    <p style="font-size: 0.9rem; color: #666;">
+      # co-corresponding author
+    </p>
+
     {% assign papers = site.data.publications | sort: 'year' | reverse %}
-    <ul class="pub-list">
+
+    <ul class="pub-list" style="list-style: none; padding-left: 0;">
       {% for paper in papers %}
-      <li>
-        {% if paper.url and paper.url != empty %}<a href="{{ paper.url | escape }}"><strong>{{ paper.title | escape }}</strong></a>{% else %}<strong>{{ paper.title | escape }}</strong>{% endif %}<br>
-        <span>{{ paper.authors | escape }}. <i>{{ paper.journal | escape }}</i> ({{ paper.year }}).</span>
+
+      <li style="margin-bottom: 1.8rem; line-height: 1.8;">
+
+        {{ paper.authors | markdownify | remove: '<p>' | remove: '</p>' }}
+
+        <u>{{ paper.title | escape }}</u>
+
+        <strong><em>{{ paper.journal | escape }}</em></strong>
+        {{ paper.volume }} ({{ paper.year }}).
+
+        <span style="white-space: nowrap;">
+          {% if paper.url %}
+          [<a href="{{ paper.url | escape }}"
+              target="_blank" rel="noopener noreferrer">HTML</a>]
+          {% endif %}
+
+          {% if paper.pdf %}
+          [<a href="{{ paper.pdf | relative_url }}"
+              target="_blank" rel="noopener noreferrer">PDF</a>]
+          {% endif %}
+        </span>
+
       </li>
+
       {% endfor %}
     </ul>
-    {% endif %}
+
   </div>
 </section>
