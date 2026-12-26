@@ -187,20 +187,6 @@ p + p { margin-top: 1em; }
   border-radius: 8px;
 }
 
-/* Larger header branding */
-
-header .brand img {
-  width: 76px;
-  height: 76px;
-}
-
-header .brand-name {
-  font-size: 36px;
-}
-
-header .brand-sub {
-  font-size: 16px;
-}
 
 /* Mobile layout */
 
@@ -214,13 +200,5 @@ header .brand-sub {
     gap: 32px;
   }
 
-  header .brand img {
-    width: 56px;
-    height: 56px;
-  }
-
-  header .brand-name {
-    font-size: 28px;
-  }
 }
 
