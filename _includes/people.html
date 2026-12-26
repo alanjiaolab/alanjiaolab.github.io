@@ -1,0 +1,30 @@
+<section class="section people" id="people" aria-labelledby="people-title">
+  <div class="wrap">
+    <div class="simple-head"><span class="eyebrow">Our team</span><h2 id="people-title">People</h2></div>
+    <div class="people-list">
+      {% for member in site.data.members %}
+      <article class="person">
+        <figure class="portrait">
+          <span class="portrait-fallback" aria-hidden="true">{{ member.initials | escape }}</span>
+          {% if member.photo and member.photo != empty %}
+          <img src="{{ member.photo | relative_url | escape }}" alt="{{ member.name | escape }}" width="696" height="1000" onerror="this.hidden=true;this.style.display='none';">
+          {% endif %}
+        </figure>
+        <div class="person-copy">
+          {% if member.category %}<span class="eyebrow">{{ member.category | escape }}</span>{% endif %}
+          <h3>{{ member.name | escape }}</h3>
+          <p class="role">{{ member.role | escape }}{% if member.affiliation %}<br>{{ member.affiliation | escape }}{% endif %}</p>
+          {% if member.bio %}<div class="bio">{{ member.bio | markdownify }}</div>{% endif %}
+          {% if member.email and member.email != empty %}<a class="text-link" href="mailto:{{ member.email | escape }}">{{ member.email | escape }} <span aria-hidden="true">↗</span></a>{% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    {% if site.data.lab.recruitment.open %}
+    <div class="recruit-note">
+      <div><strong>{{ site.data.lab.recruitment.heading | escape }}</strong><p>{{ site.data.lab.recruitment.people_note | escape }}</p></div>
+      <a class="text-link" href="#join">View opportunities <span aria-hidden="true">→</span></a>
+    </div>
+    {% endif %}
+  </div>
+</section>

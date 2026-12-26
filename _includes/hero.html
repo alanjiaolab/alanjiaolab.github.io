@@ -1,0 +1,24 @@
+<section class="hero" id="home" aria-labelledby="home-title">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">{{ site.data.lab.home.eyebrow | escape }}</span>
+      <h1 id="home-title">{{ site.data.lab.home.headline | escape }} <em>{{ site.data.lab.home.highlight | escape }}</em></h1>
+      <p>{{ site.data.lab.home.intro | escape }}</p>
+      <div class="actions">
+        <a class="button primary" href="#research">Explore our research <span aria-hidden="true">→</span></a>
+        <a class="button secondary" href="#join">Join our lab <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <figure class="hero-art">
+      <div class="logo-orbit"><div class="logo-large" role="img" aria-label="Jiao Lab logo: three spheres on a purple epigenetic landscape"></div></div>
+      <figcaption>{{ site.data.lab.name | escape }} · {{ site.data.lab.university | escape }}</figcaption>
+    </figure>
+  </div>
+</section>
+<div class="topics" aria-label="Research topics">
+  <div class="wrap topic-inner">
+    {% for topic in site.data.lab.home.topics %}
+    <span>{{ topic | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>
+    {% endfor %}
+  </div>
+</div>
