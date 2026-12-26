@@ -1,24 +1,30 @@
-<section class="hero" id="home" aria-labelledby="home-title">
+
+<section class="hero" id="home">
   <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <span class="eyebrow">{{ site.data.lab.home.eyebrow | escape }}</span>
-      <h1 id="home-title">{{ site.data.lab.home.headline | escape }} <em>{{ site.data.lab.home.highlight | escape }}</em></h1>
-      <p>{{ site.data.lab.home.intro | escape }}</p>
-      <div class="actions">
-        <a class="button primary" href="#research">Explore our research <span aria-hidden="true">→</span></a>
-        <a class="button secondary" href="#join">Join our lab <span aria-hidden="true">→</span></a>
+
+    <div class="hero-intro">
+      <h1 class="lab-introduction">
+        We are a chromatin and cancer biology lab in the
+        Department of Molecular and Cellular Biology
+        at the University of Guelph, Canada.
+      </h1>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#research">
+          Explore our research →
+        </a>
+
+        <a class="btn btn-outline" href="#join">
+          Join our lab →
+        </a>
       </div>
     </div>
-    <figure class="hero-art">
-      <div class="logo-orbit"><div class="logo-large" role="img" aria-label="Jiao Lab logo: three spheres on a purple epigenetic landscape"></div></div>
-      <figcaption>{{ site.data.lab.name | escape }} · {{ site.data.lab.university | escape }}</figcaption>
-    </figure>
+
+    <div class="hero-photo">
+      <img
+        src="{{ '/assets/images/summerlee.jpg' | relative_url }}"
+        alt="Summerlee Science Complex, University of Guelph">
+    </div>
+
   </div>
 </section>
-<div class="topics" aria-label="Research topics">
-  <div class="wrap topic-inner">
-    {% for topic in site.data.lab.home.topics %}
-    <span>{{ topic | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>
-    {% endfor %}
-  </div>
-</div>
