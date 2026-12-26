@@ -1,8 +1,23 @@
-# Add papers using the example below. Keep [] until the first paper is added.
-# Replace the [] line with entries like these (remove the leading # characters):
-# - title: "Paper title"
-#   authors: "Author A, Author B, Author C"
-#   journal: "Journal Name"
-#   year: 2027
-#   url: "https://doi.org/10.xxxx/xxxxx"
-[]
+- title: "H3K27M cooperates with ASCL1 to maintain progenitor states and drive gliomagenesis."
+  authors: "**Jiao AL**, Maghrouni A, Gutierrez A, Annett A, Manokaran C, Wen T, Grassl N, Chan JH, Nguyen S, Bou-Tayeh B, Jawhar W, Le Dily F, Kleinman CL, Di Croce L#, Jabado N#, Shi Y#."
+  journal: "Nat. Commun."
+  volume: "17, 11510"
+  year: 2026
+  url: "https://www.nature.com/articles/s41467-026-78138-z"
+  pdf: "/assets/publications/Jiao_NatCommun_2026.pdf"
+
+- title: "An E2 ubiquitin-conjugating enzyme links diubiquitinated H2B to H3K27M oncohistone function."
+  authors: "**Jiao AL#**, Sendinc E, Zee BM, Wallner F, Shi Y#."
+  journal: "Proc. Natl. Acad. Sci."
+  volume: "121(48), e2416614121"
+  year: 2024
+  url: "https://www.pnas.org/doi/full/10.1073/pnas.2416614121"
+  pdf: "/assets/publications/Jiao_PNAS_2024.pdf"
+
+- title: "Human nuclear RNAi-defective 2 (NRDE2) is an essential RNA splicing factor."
+  authors: "**Jiao A**, Perales R, Umbreit NT, Haswell JR, Piper ME, Adams BD, Pellman D, Kennedy S, Slack FJ."
+  journal: "RNA"
+  volume: "25, 352–363"
+  year: 2019
+  url: "https://rnajournal.cshlp.org/content/25/3/352"
+  pdf: "/assets/publications/Jiao_RNA_2019.pdf"
