@@ -300,4 +300,25 @@ p + p { margin-top: 1em; }
 }
 
 
+/* Full-width genomic tracks banner */
+
+.genome-banner {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.genome-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: none;
+  border: none;
+  border-radius: 0;
+}
+
+
+
 
