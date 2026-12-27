@@ -321,16 +321,21 @@ p + p { margin-top: 1em; }
 }
 /* Keep the genomic banner at the bottom of the first screen */
 
+/* Keep the genomic banner at the bottom of the first screen */
+
 @media (min-width: 769px) {
   .hero {
     min-height: calc(100svh - 86px - 13.4vw);
     box-sizing: border-box;
     display: flex;
     align-items: center;
+    justify-content: center;
   }
 
   .hero .hero-wide {
     width: 100%;
+    margin-left: auto;
+    margin-right: auto;
   }
 }
 
