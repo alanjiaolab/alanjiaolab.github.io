@@ -321,6 +321,27 @@ border: none;
 border-radius: 0;
 }
 
+/* Research figures */
+
+.research-heading { min-width: 0; }
+
+.research-image {
+  display: block;
+  width: 100%;
+  max-width: 340px;
+  height: auto;
+  margin-top: 24px;
+  object-fit: contain;
+}
+
+@media (max-width: 720px) {
+  .research-image {
+    max-width: 300px;
+    margin-top: 18px;
+    margin-bottom: 12px;
+  }
+}
+
 
 
 ~
