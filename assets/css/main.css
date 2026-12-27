@@ -313,7 +313,8 @@ p + p { margin-top: 1em; }
 .genome-banner img {
   display: block;
   width: 100%;
-  height: auto;
+  height: 13.4vw;
+  object-fit: fill;
   max-width: none;
   border: none;
   border-radius: 0;
