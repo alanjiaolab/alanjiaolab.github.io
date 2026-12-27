@@ -6,7 +6,7 @@ intro: |-
 
   **Our overarching goal is to use cancer mutations as tools to uncover general principles of gene regulation and cell fate control across biological systems.**
 directions:
-- title: How do we detoxify oncohistone function?
+- title: Detoxifying oncohistone function
   description: >-
     Strategies that inhibit oncohistone function are critical for developing new therapies for diffuse
     midline gliomas, but identifying these strategies at scale remains difficult. We have previously
@@ -18,7 +18,7 @@ directions:
   - Genetic suppressors
   - '*C. elegans*'
   - Functional genomics
-- title: How do we leverage altered chromatin states in cancer?
+- title: Leveraging altered chromatin states
   description: >-
     Cancer-specific chromatin states create cancer-specific vulnerabilities, but some vulnerabilities
     are masked under optimal growth conditions. We have recently established an *in vitro* system
