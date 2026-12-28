@@ -342,6 +342,22 @@ border-radius: 0;
   }
 }
 
+/* Research layout without numbering */
+
+.research-row {
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.4fr);
+}
+
+@media (max-width: 720px) {
+  .research-row {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .research-row .research-copy {
+    grid-column: 1;
+  }
+}
 
 
 ~
